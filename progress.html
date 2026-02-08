@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/progress.css">
+</head>
+<body>
+
+<header>
+    <h1>Readify</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explorer.html">Books</a></li>
+            <li><a href="progress.html" class="active">Progress Tracker</a></li>
+            <li><a href="recommender.html">Recommender</a></li>
+            <li><a href="flow.html">Reading Flow</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="progress-page">
+    <section class="tracker-form">
+        <h2>Track Your Reading Progress</h2>
+        <p>Enter your reading details to see your progress and estimate finish time.</p>
+        <form id="progress-form">
+            <input type="number" id="total-pages" placeholder="Total Pages" min="1" required>
+            <input type="number" id="pages-read" placeholder="Pages Read" min="0" required>
+            <input type="number" id="daily-speed" placeholder="Pages per Day" min="1" required>
+            <button type="submit">Calculate Progress</button>
+        </form>
+    </section>
+
+    <section class="progress-results">
+        <h3>Progress</h3>
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <p id="percentage-completed">0%</p>
+        <p id="estimated-days">Estimated finish: 0 days</p>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-about">
+            <h4>About Book Haven</h4>
+            <p>Your ultimate online bookstore. Discover, read, and track your favorite books anytime, anywhere.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Books</a></li>
+                <li><a href="progress.html">Progress Tracker</a></li>
+                <li><a href="recommender.html">Recommender</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>Email: support@bookhaven.com</p>
+            <p>Phone: +94 77 123 4567</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Book Haven. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/progress.js"></script>
+</body>
+</html>

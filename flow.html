@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/flow.css">
+</head>
+<body>
+
+<header>
+    <h1>Readify</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explorer.html">Books</a></li>
+            <li><a href="progress.html">Progress Tracker</a></li>
+            <li><a href="recommender.html">Recommender</a></li>
+            <li><a href="flow.html" class="active">Reading Flow</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="reading-flow-page">
+    <!-- Cozy Sounds Section -->
+    <section class="cozy-sounds">
+        <h2>Cozy Reading Sounds</h2>
+        <p>Enhance your reading experience with relaxing background sounds.</p>
+        <div class="sound-buttons">
+            <button class="sound-btn" data-sound="rain">Rain 🌧️</button>
+            <button class="sound-btn" data-sound="coffee">Coffee Shop ☕</button>
+            <button class="sound-btn" data-sound="fireplace">Fireplace 🔥</button>
+            <button id="stop-sounds">Stop All ❌</button>
+        </div>
+        <audio id="rain" loop src="sounds/rain.mp3"></audio>
+        <audio id="coffee" loop src="sounds/coffee.mp3"></audio>
+        <audio id="fireplace" loop src="sounds/fireplace.mp3"></audio>
+    </section>
+
+    <!-- Completed Books Tracker -->
+    <section class="completed-books">
+        <h2>Track Completed Books</h2>
+        <p>Mark books as completed and revisit them anytime.</p>
+        <div class="books-list">
+            <label><input type="checkbox" data-book="1984"> 1984 – George Orwell</label>
+            <label><input type="checkbox" data-book="Hobbit"> The Hobbit – J.R.R. Tolkien</label>
+            <label><input type="checkbox" data-book="Pride"> Pride and Prejudice – Jane Austen</label>
+            <label><input type="checkbox" data-book="HarryPotter"> Harry Potter – J.K. Rowling</label>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-about">
+            <h4>About Book Haven</h4>
+            <p>Your ultimate online bookstore. Discover, read, and track your favorite books anytime, anywhere.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Books</a></li>
+                <li><a href="progress.html">Progress Tracker</a></li>
+                <li><a href="recommender.html">Recommender</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>Email: support@bookhaven.com</p>
+            <p>Phone: +94 77 123 4567</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Book Haven. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/flow.js"></script>
+</body>
+</html>

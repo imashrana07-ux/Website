@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/feedback.css"> <!-- Optional page-specific CSS -->
+</head>
+<body>
+
+<header>
+    <h1>Readify</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explorer.html">Books</a></li>
+            <li><a href="progress.html">Progress Tracker</a></li>
+            <li><a href="recommender.html">Recommender</a></li>
+            <li><a href="flow.html">Reading Flow</a></li>
+            <li><a href="feedback.html" class="active">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="feedback-page">
+    <!-- Feedback Form -->
+    <section class="feedback-form-section">
+        <h2>Send Us Your Feedback</h2>
+        <form id="feedback-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Submit Feedback</button>
+        </form>
+        <p id="feedback-msg" class="feedback-msg"></p>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <button class="faq-question">How can I track my reading progress?</button>
+            <div class="faq-answer">
+                <p>Use the Progress Tracker page to log your reading progress and track your books.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">How do I get book recommendations?</button>
+            <div class="faq-answer">
+                <p>Visit the Recommender page to get personalized book suggestions based on your reading history.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">Can I subscribe to the newsletter?</button>
+            <div class="faq-answer">
+                <p>Yes! Enter your email on the homepage to receive weekly updates and book suggestions.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-about">
+            <h4>About Book Haven</h4>
+            <p>Your ultimate online bookstore. Discover, read, and track your favorite books anytime, anywhere.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Books</a></li>
+                <li><a href="progress.html">Progress Tracker</a></li>
+                <li><a href="recommender.html">Recommender</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>Email: support@bookhaven.com</p>
+            <p>Phone: +94 77 123 4567</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Book Haven. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/feedback.js"></script>
+</body>
+</html>

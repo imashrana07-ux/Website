@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loader">
+    <div class="spinner"></div>
+</div>
+
+<!-- Main Content -->
+<div id="main-content" class="hidden">
+<header>
+    <h1>Readify</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explorer.html">Books</a></li>
+            <li><a href="progress.html">Progress Tracker</a></li>
+            <li><a href="recommender.html">Recommender</a></li>
+            <li><a href="flow.html">Reading Flow</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+</header>
+
+<main>
+<!-- Hero Section -->
+<section class="hero-fullscreen">
+    <div class="overlay">
+        <div class="hero-content">
+            <h2 id="quote-text">"Loading inspiring quote..."</h2>
+            <p>Explore amazing books, track your reading progress, and discover your next favorite author!</p>
+            <a href="explorer.html" class="btn">Explore Books</a>
+        </div>
+    </div>
+</section>
+
+<!-- Author of the Day -->
+<section class="author-of-day">
+    <h3>Author of the Day</h3>
+    <div class="author-content">
+        <div class="author-text">
+            <h4 id="author-name">Loading...</h4>
+            <p id="author-desc">Loading description...</p>
+        </div>
+        <div class="author-img">
+            <img id="author-img" src="" alt="Author Image">
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+    <h3>Subscribe to our Newsletter</h3>
+    <p>Get weekly book recommendations and updates.</p>
+    <div class="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email">
+        <button id="subscribe-btn">Subscribe</button>
+    </div>
+    <p id="newsletter-msg" class="newsletter-msg"></p>
+</section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-about">
+            <h4>About Book Haven</h4>
+            <p>Your ultimate online bookstore. Discover, read, and track your favorite books anytime, anywhere.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Books</a></li>
+                <li><a href="progress.html">Progress Tracker</a></li>
+                <li><a href="recommender.html">Recommender</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>Email: support@bookhaven.com</p>
+            <p>Phone: +94 77 123 4567</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Book Haven. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/recommender.css">
+</head>
+<body>
+
+<header>
+    <h1>Readify</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explorer.html">Books</a></li>
+            <li><a href="progress.html">Progress Tracker</a></li>
+            <li><a href="recommender.html" class="active">Recommender</a></li>
+            <li><a href="flow.html">Reading Flow</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="recommender-page">
+    <section class="recommender-controls">
+        <h2>Find Your Next Book</h2>
+        <div class="dropdowns">
+            <select id="genre-select">
+                <option value="">Select Genre</option>
+                <option value="fiction">Fiction</option>
+                <option value="fantasy">Fantasy</option>
+                <option value="sci-fi">Sci-Fi</option>
+                <option value="mystery">Mystery</option>
+            </select>
+
+            <select id="length-select">
+                <option value="">Select Length</option>
+                <option value="short">Short (&lt;200 pages)</option>
+                <option value="medium">Medium (200-400 pages)</option>
+                <option value="long">Long (&gt;400 pages)</option>
+            </select>
+
+            <button id="pick-btn">Pick a Book 📖</button>
+        </div>
+    </section>
+
+    <section class="book-suggestion">
+        <div class="book-card" id="book-card">
+            <img id="book-image" src="" alt="Book Cover">
+            <h3 id="book-title">Your recommendation will appear here</h3>
+            <p id="book-author"></p>
+            <button id="save-btn">Save to Reading List 💾</button>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-about">
+            <h4>About Book Haven</h4>
+            <p>Your ultimate online bookstore. Discover, read, and track your favorite books anytime, anywhere.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explorer.html">Books</a></li>
+                <li><a href="progress.html">Progress Tracker</a></li>
+                <li><a href="recommender.html">Recommender</a></li>
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p>Email: support@bookhaven.com</p>
+            <p>Phone: +94 77 123 4567</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Book Haven. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="data/books.js"></script>
+<script src="js/recommender.js"></script>
+</body>
+</html>
